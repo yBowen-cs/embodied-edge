@@ -1,0 +1,2 @@
+# Robotics working notes
+Start with README.md. Keep the demo simulation-only unless physical integration is requested. Preserve the headless, standard-library test path: `python -m unittest discover -s tests -v`. Introduce planning before perception. Record coordinate conventions, time units and seeds. Mark scripted, simulated and measured behavior clearly. Keep this project independent of sibling folders.
